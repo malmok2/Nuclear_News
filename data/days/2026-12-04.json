@@ -1,0 +1,859 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T18:09:17+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 미래 성장 이끌 ‘20대 핵심기술’ 선포…에너지 혁신 속도 낸다",
+          "publisher": "팝콘뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NaGtDb2hvMUJVYXo1b3dWX0tRR3ZVZGJ5bTVGS0pNczI4amhkcl9Ickx5SkFrUTdGWUNRQjl6dnI4UmJDeFI4eHJuMFktTkx6cE1lZmlHVnhsMnViU3dEa1hHSU16MHI5eWNwUW5Wa9IBckFVX3lxTFBSYkl3dVFmdGppOUFoUngwYlZSblhNSllRZ01Halpya0VSS2JnU3ZjV01zUFBUa1FOUkl1QnBlZzEyTHhxZUg3eDBlQU40UExHQi1UckFyV0xvX0RpSXhJTkFzMUFqczBiN082SUlya2F5dw?oc=5",
+          "published": "2026-12-03T06:45:06+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 미래 성장 이끌 20대 핵심기술 선정…AI·로봇 개발 추진",
+          "publisher": "폴리뉴스 Polinews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qcXJ3WXhoLWRfSm1FejNuT3IxU2FPVmJRQXZabHJKVVFXQ0F5UUlKSE5YdG1TTU91STIyWFBBQ3RUNG15VjBhLUZDLWROc29vTnZ2YjBRX3VkUHYyRzB6VU5UTWxtTlNKMndabHRn?oc=5",
+          "published": "2026-12-03T07:11:11+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 미래 성장 이끌 20대 핵심기술 선정",
+          "publisher": "이뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIY1llOHdEcW1WMzU2eXdBVVpqTkhxWjFDSWUzRXVoQl9GTDZReHJTNHJ6TzVzZFEteW1ybWRfaG1aTjM5QzQ0XzhiMWo5d0FvYnNyYWtWcXQydUEzQl9rQVdRa3JFcHM5bTlDODV2d2rSAXRBVV95cUxOZk5YdXRXb3VYbWtxUUlXcVp6MG9EakY4aEVoVGtQSlVTZEFkMzBPbjZYaUxpZFRCbzJsMXdTb0kwdE1Odl91Nm5xVmxyaml4YmJuUFhnQUFfUjZLZFM0NV9qcDNKLUc2MDQ0XzdKSHVaRXVRTQ?oc=5",
+          "published": "2026-12-03T09:55:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 미래 성장 이끌 20대 핵심기술 선정…AI·로봇 개발 속도",
+          "publisher": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZTjVQS1NGNjdWYktsMjZzSUpfaHVONVptZDRmaFFHSmhqRl9yZGRTMUpsSXVxTHNrekZBbnNBQWZabVQzRzdKdEIxalVlc0h1R1ZNbi10bzRkdVdLdnc?oc=5",
+          "published": "2026-12-03T12:16:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.755,
+      "id": 0
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Seoul Says China and U.S. Unlikely to Recognize North Korea as Nuclear Power",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rM1diXzYzbDN4VEFQUEMzT3JFV1Zyb0JHOVBYby1Zekt1aWVGZ2VtYlFtVXFXa2NmQjB6a2hncFBuSGxMX1ZzaTZjQWc4MU9sdzhxT3FsQlE?oc=5",
+          "published": "2026-12-03T05:03:57+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "China does not recognize North Korea as nuclear power, Cheong Wa Dae says",
+          "publisher": "The Korea Times",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeS1WR2pXaTF3ci1VZ2dpWWFQenlfUDFiWGtMa0hSMTFfTFVqYUpicGxGX1I1Wm5kRHRuSnR6MnAwaExjLWNOdkdfVUVJaEQzWGc0NUZNbjNmNTM3SjFZRFptV2JaWHFzZGlVektoYkYxMFJFOE9PT3BPYmp6ODlXXzV1OVAtSTJMeEdYempiUG5SLTJHWk93VDlxeW9LZ015NmlkWktLTVJCS1N5dTFwaHlaZW1uZUhoSVhqSGRibW1IU0pSMXNDWjFlZGtvdnBNckHSAdcBQVVfeXFMUHlYRnM1OXVJMW5HWjBEOFRrcGUtYndidUZYNVFLZnZud29LekR1QmR5bFY5dHgzZU84MFFXdjk1YXlhbVJKbnpocG44d3BLR0VkSnZHUG12LXBQeFVlTDdlVTRrMW55TnZZR0ZNM0J4dmNEOXdXVWRPME50V1lEcW1Tb1pwdFpScFY4aW5lSFp6SS1XWEpiTFJ6Um9lSXNHMzd3cVg3cWlYR3lyV3RzamVNeFFGX3lNVU16cExVWVlVV2wwWllIeTBpNFFMMmI4NjVqTXREWlE?oc=5",
+          "published": "2026-12-03T05:52:03+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Seoul: \"China does not recognize North Korea as a nuclear power.\"",
+          "publisher": "Agenzia Nova",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVjZQVW96VzIxNmdRWXo3N2tJNGo4OTRQdThBTlRkQ1EzcVVnVDdrVUJGTE5yTmgtSGdDSm81dFNiQjBYV1lDcjdwUFBiRDJCTC1UTmo4YmJ2QU4xdFBRTUNOZzRjUlQ4QXlwaDJSNDlzbHNwZm5BTFpwcGFVbDNnUjhDVEFYdVZtcU1jVmFaZHBhbVByVi1QeDc0Z2htRnZ3?oc=5",
+          "published": "2026-12-03T06:54:11+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Blue House official says that China, U.S. not likely to recognize North Korea as nuclear power",
+          "publisher": "Korea JoongAng Daily",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTGFSMkFJNHVtSW4zanIwNXEzSnpnbEJjSHJXMjVVUS1ZUjh4VlBiZHZCTlRSMUtvOWwtRHJfS2l0OXlKOU10dFZUVHBMMFlXMldFLWZKRnRYNXBsMGV4eENVWWt5dmd4OWNWNlZfQ3JPZ254MmtOcnlmeU1tNGYxRU9aa25uLXNZMG1BYmVIZFE3VHJzaFN1S1lWQXBvb2JTUmhZRUdLN2gzdGpoRmlXR2JPTm1iLVd0ZUxXcG5Ca25kNDYyYkdiLWY1ZlBkbHFPY0Jib3FuSzY?oc=5",
+          "published": "2026-12-03T10:03:57+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.663,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원 `미래동력 확보` 20대 핵심기술 제시…SMR·로봇 등",
+          "publisher": "국제신문",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmhHNFZtNE56N0dJUmhBT0Z5bEdjR3ZSeGVQYjNEc2hBSHcxSXNaZjdFelhqd0pBTWVTQUQxcldXM29oMmxPZjVFR21pdzJIN1hLY0NBVHlCQlYycElNS0ZjbVFnVXo5X201MlhETU9hTjVVU25aclcxYjhIY1lRQ3pBYVQ1LVUyZHplZE1B?oc=5",
+          "published": "2026-12-03T06:53:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 `미래동력 확보` 20대 핵심기술 제시…SMR·로봇 등",
+          "publisher": "국제신문",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMjRCT080aHNqcmJtR1g4azlLelRZZDNPSFZrNUhQNGJfeDY1ZXU4a2t2OEswdVF5WC1PRGlCTGhWM2k0d19uYW1ESmRnSUU5TnIxd2NBWHNMQlBGalJqcFdYOXNkcUZTazMweW9seENWS29KZXJ2M2hUUFNWWWN1TGFoSTZrdWFCY3JyOU04UWRwVlE?oc=5",
+          "published": "2026-12-03T06:53:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 미래 성장동력 확보 20대 핵심기술 개발 선포",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpVkhNd004QU1scTJud1NZeVZ2eFVTUHBCbG1xREt4VDdPRGVsWFVhcGUyWHE2SDBHLWVNeGl1aElGclh0OHJsMGJaQ05EZXlRSlNYZDlKWWI0VHlqZXNTddIBYEFVX3lxTFBpVkhNd004QU1scTJud1NZeVZ2eFVTUHBCbG1xREt4VDdPRGVsWFVhcGUyWHE2SDBHLWVNeGl1aElGclh0OHJsMGJaQ05EZXlRSlNYZDlKWWI0VHlqZXNTdQ?oc=5",
+          "published": "2026-12-03T08:47:13+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 미래 성장동력 확보 20대 핵심기술 개발 선포",
+          "publisher": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EQndJSmpVTUR2YnJfTHZiTVVYS2xGNVY4ZU1DRkNJQWZ4RlZiSnRUVF85eHE2aGpFcUI1V2hyUWlZcEJzUzl3YXJCUkRaM0pDRWc?oc=5",
+          "published": "2026-12-03T08:47:13+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.61,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한국수력원자력, 미래 성장 이끌 20대 핵심기술 개발 선포",
+          "publisher": "다경뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nWHUxdTQ2Q0tGN0xPRjlKaXl4c2JWMkUzNUVCdzR0dFhCcHpsdTZ3QmFCenljeDdBMVlxa3Q1Q1E1M25B?oc=5",
+          "published": "2026-12-03T06:36:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 미래 성장 이끌 20대 핵심기술 개발 선포",
+          "publisher": "데일리안",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOX0RYc2tBanhfcThKc3MydU1TQXR4Zi1XTlgzd1pXbFpNZkRPVzdCUGMyWmNBMFNkcnhrR0pDYklzd3dkaVQtNTRoX0JVUjNlaEhDWlNiMGtjNkE4VnIzRjg0X3NkRHAxSlNQXzFtRndmLUVvS3lLVW4tbUlMcWRCTXJ2aGsxdnBSdy1McFhFeWQ5Sy1ydlVvS3hjWm9wYnk3aUhyemtiaG9HYlpiWjY3RVlkU0RqaGZEVEF2akdSNEpCN2F2ODJHakVZcVE3M2NYMzRndlJiQVBPeHBpQ2dOUGxJZlVxVFJVV1c2Z1M3RVcwdEJVWHBGYnN0X0tqeWdVYm5n?oc=5",
+          "published": "2026-12-03T06:59:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 미래 성장 이끌 20대 핵심기술 개발 선포",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzeGhSUlR1TzB1MTlzZHZKdzJNYVVHdWpJNjdqY0RCWTBSZDI4UFBJVGZ6QTdld1U3UkpYWFhiSVBtYU1TRFpPeTVoc2cyQUk1aTV3TVNaT052ZmVDWFVEZlFfM3R1Y1NfSEpMMHBB?oc=5",
+          "published": "2026-12-03T08:21:01+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한국수력원자력, 핵심기술 개발 선포식..20대 핵심기술 공개",
+          "publisher": "에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jQXE3S1lNOFR0cVhnUU1zeFJUN2RrNHFXSDNBdzdCQlpGXzRpUGRIZnNBS1JNV2RXbU5PTnhKSTdLcW9tY2RLdGZSMkhzVXdLSTl3X3BteWFtUXF1cEYzT09LcHVvMkhyNEVzUHpMWEw?oc=5",
+          "published": "2026-12-03T08:40:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.605,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력안전위원회 내년 예산 3,079억 확정... SMR 안전규제 중점 투자",
+          "publisher": "에너지타임뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oQW9UT3dYVXpZOUgxSG5XaVR0MDZtYUZHekhvWjZYZDVhenFnQUtLazJCd1ViNk1xQjN3NEkyNkxTUmp4TXZQa0RnY0s4b3BCSTNLY0tWNE50MDFOeUxKOE9uU0FFOVdkaEFDNWtvQzdZZ9IBdkFVX3lxTFB2QXVBVGsyRTRldXkzSzMxWHMtSGtCWlkzcnU5blZUNmd0dWxaSk5iT3JOc2FOcDhScjIzclRhUUNoY00wdklDWF96clFiX2RwTE80dFNYeW1FYUJ6UnB1SE41cmpiSzQ4aGVhNHhEckEtVUNqd1E?oc=5",
+          "published": "2026-12-03T00:26:34+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전위원회, 내년 예산 3079억 확정…올해보다 152억 증가",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5Q1VFWWNzYVBQMkt6NThtSEd1NXQ5YlVrcFV3ZWRycXBXSE5Od3lsQzNpUWhFTENDeWlSM3ptcDBzTDVZMG1icEFKRDJUMEM4UFZNeE5EX1R5SFFNNDlqUnZzaXRLUUdEcUxUSNIBbEFVX3lxTFA5Q1VFWWNzYVBQMkt6NThtSEd1NXQ5YlVrcFV3ZWRycXBXSE5Od3lsQzNpUWhFTENDeWlSM3ptcDBzTDVZMG1icEFKRDJUMEM4UFZNeE5EX1R5SFFNNDlqUnZzaXRLUUdEcUxUSA?oc=5",
+          "published": "2026-12-03T00:43:35+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전위원회, 내년 예산 3079억 확정…올해보다 152억 증가",
+          "publisher": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05bUI4am5WWE1vR21sSFdLaVE3SHpVYV95UUM0T0lHQVZNYnFyOFlIbHBvd3lkcWtjNmc2dkFmQ0Q4OEtmSnJZQXg3OFBsMEdacHNxSlhUX0FhQndzbWhEUDU4WTJpMjjSAWxBVV95cUxQOUNVRVljc2FQUDJLejU4bUhHdTV0OWJVa3BVd2VkcnFwV0hOTnd5bEMzaVFoRUxDQ3lpUjN6bXAwc0w1WTBtYnBBSkQyVDBDOFBWTXhORF9UeUhRTTQ5alJ2c2l0S1FHRHFMVEg?oc=5",
+          "published": "2026-12-03T00:43:35+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전위원회 '27년 예산 3,079억 원 확정",
+          "publisher": "OTN뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HYl85MktlZFprVlFnejVlYjBhUzA4T2tIalpOLVhuTlFVSktYZXIzUEJMRUZ3bnZ2TFBQS3NTRmhlVFFTU1JOeDdmaG01Ymgwd0pHTi1DWjRleVNveGJVUXRRM3FiZUx6?oc=5",
+          "published": "2026-12-03T02:58:12+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력안전위원회, 내년 예산 3079억원 확정…SMR 안전규제 체계 구축에 집중 투자",
+          "publisher": "와이드경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iSEFRMmpGRDFxdGRkeXFjNGFOTGs0RmQ2dUFpWHdZZjBRdHNaUDRmR2l4WFJic1M5M042R3B0QUJ4Vy04V2NYQ3NJaElLWnFlUkl2dkpqVTV1YkQxbHNfSHkxcDM4c3VIUXJkNQ?oc=5",
+          "published": "2026-12-03T05:35:32+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 3.477,
+      "id": 4
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Duke Energy Seeks 20-Year License Extension for Brunswick Nuclear Plant",
+          "publisher": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQajYwS2c2Y2ZSazJxbVhtTEhydDZRQlZyRG5CSEFKR0hLR19Hbm9ZOERVWWZhVklOZUxwVzNaTU5aUEYxYTZkTnJhUmdhOU45X1FseDFxcHNfQXBEcEhhRmZldXlzdl9uc1ozRHRNWGZFMzhmQjJYNHY4UXBtWHhjb1JxRVotaFhuZS1yeFlSc3hkTHlwa3pKc2xZS1U3U2dsaTFTTFBLN2U4RGh4X0dON0tZU3E3N2VwVzVoRGh0SF9sZw?oc=5",
+          "published": "2026-12-02T20:44:28+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy looks to extend operating license for Brunswick Nuclear Plant",
+          "publisher": "ExchangeMonitor",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3RuRURmOTQ2MzE1cWxaTUpNc1hMbm5GQkxZTzhSdWwtYjJ1OWJZWmU1N2ljV1dNWkR0ZmQ4MXNKWUNzdUUzNkE5YkxGbjl2Y3VHVmlYdGlBMkQ4VktXcng2SjNUS3Ytdl9VLXN0TkpoNFFSQlZsc09CaDZubXdsa1RpcEpVdG9WRnFTSjBndEJwN3M2T1hDYlE0NnlCVmo3eXhja1FqQnZvUQ?oc=5",
+          "published": "2026-12-02T21:30:52+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy seeks 20-year extension for Brunswick Nuclear Plant operation",
+          "publisher": "WECT",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGh3MzdURm5lN21kaWFhY04tRUxmTngtaEcyaEp1Ukkxd0Q2bzllTzZJVXR2dGZ4MU1Sb0JjbmptVnhacVJicDdMRFg0WXc0VldGVk05NXVFN1BHVjFwdGdjdTZoZHFiUE9VeFlIR3FjS3dkWDJ5dWd4a3YteEppNTBlaWlHNUFfaFlpam1URkdoYWVUMlltQmpWX1NGOXNaQ3BoX9IBuAFBVV95cUxPRzdWQ3o5N3NwQ2ZvVHFrUVdlQTAyeVQ0ZHRqeWRxX1ZuaEVkVlI0LTdiU2p4cFM0b3RRV3BsdEozWE0wTWtuUTBMMmx4VW5wUGw0eUhRck5UZzJ4ZndtY09fdkJVeU1XN2lGSHVBanVNS09rYWI5U09LMnk4Z0dScDRwRm1tNTk0TmhQYUpHSjR5UzNmSnhKaVYtS21kYS1VU2drLVhFMXRvSzNUbkhkam5ORDJUQVA4?oc=5",
+          "published": "2026-12-02T21:48:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy seeks 20-year extension for Brunswick Nuclear Plant operation",
+          "publisher": "WECT",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzFIRUlvOG5xSXNVUlM0MERSSEltODJ0S1pmVUEyeGt5cU1RNmVBRHZJRm1iUE1zaEUwOWp1Z2RZaTZvbkxIRGpJbnYtdkhMSVJIUFJZY1VXQ2pUMThCckhZczJRZGZ6ajc1VWZvY2JSb2NyV2JQb3BuOE40dlUwMGJaZWRtMXNVQWgzSUNadDN4enBvRFlnaXB4ZVEtTGJKTkhucDFNRFI1N1BX?oc=5",
+          "published": "2026-12-02T22:27:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy seeks 20-year extension to operate North Carolina nuclear plant (DUK:NYSE)",
+          "publisher": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlJFYXB1MXl5ZmIxYnVES09lSTFpWGZZTjFBblVBSDlRcXZrRHl1a0ZFVGVjbnVyQVVrcXVOQ3UzMUZ2bHZPV0RXV2VNZGxpdE05c2hSejR1SmhydTdudWxOLU5sMm5POUlWcUxaeTRSb2JNNklzR3hCNXRWcU83bzA5QXNGMXpKY0w2dHVOS0s3VzJNVG1FWklKSlh5U1FyVzM5YzdrMV9oM255WENFNzJJUQ?oc=5",
+          "published": "2026-12-02T23:32:15+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Duke Energy Seeks 20-Year Extension for Brunswick Nuclear Plant",
+          "publisher": "Crude Oil Prices Today | OilPrice.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmpqN2xyWHFVZWQtTmEwZ1pqNlJfc1hKTUpIaHhoTTZrWWdncXpBTGFfWktaYXhDT1hXcUVsWE5GNWtWSkVJUXlEcTBlZjBmbXdWQnZPMzdWeEVMcHU2MDFDSzlQS1Y2M2ZGUF9IZ3JfdS05U2lXMlBSTW1vRDJhdGlyc0pqemgyVThrNE1wMDROQVI1d1gtT3Y0Q2h3d25LM2pIMDdnM3hrZ9IBqgFBVV95cUxNcmpqN2xyWHFVZWQtTmEwZ1pqNlJfc1hKTUpIaHhoTTZrWWdncXpBTGFfWktaYXhDT1hXcUVsWE5GNWtWSkVJUXlEcTBlZjBmbXdWQnZPMzdWeEVMcHU2MDFDSzlQS1Y2M2ZGUF9IZ3JfdS05U2lXMlBSTW1vRDJhdGlyc0pqemgyVThrNE1wMDROQVI1d1gtT3Y0Q2h3d25LM2pIMDdnM3hrZw?oc=5",
+          "published": "2026-12-03T02:50:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 3.362,
+      "id": 5
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원안위 내년 예산 3079억원 확정… SMR 선제적 안전규제·R&D 대폭 확대",
+          "publisher": "파이낸스스코프",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDeTdKd29Yb1gtR1M4WktmMUhzNjlTN3FOc2FKSDBsWXZtdW5sOXk2cFFHZEJfYm1DQmVjSTY3RktKOTVIX1pKQ0Izd0o1NUVXT0x1RnVMTHJpS0pIMDdEM0ljNEpuMVpwNlE?oc=5",
+          "published": "2026-12-03T00:26:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원안위 내년 예산 3079억원···SMR 안전규제 중점 투자",
+          "publisher": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMjVXay1SS2d2UGV0Tk9UZmhMOXRraUtNeHlEenJrSFJEVl9CczVXcFVpSW9DWHFIUndNckJFQlhLOWp1OVBwdVpXazRzZV9CNlNuMFNfZXBpbHkyWXpTUHc5UGxQdUVENTZjTlV5SXhMX1NKbUpHRzRXYUpGYXY5Qw?oc=5",
+          "published": "2026-12-03T00:53:30+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원안위, 내년 예산 3,079억 확정…SMR 규제 강화",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UQU8tbHNRSHR2cGlmUnlBS0lfUWVxbzZ4Nms3dGxzYjBTdmJmbEs1RWhqYTRVWExnWV9pbXJCbk5yQnluc09rTEpGdDNtQzJTeWZxcVRPZkd3WGJVY2hoUHVrZ3o?oc=5",
+          "published": "2026-12-03T00:53:53+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원안위 내년 예산 3,079억 원 확정...SMR 규제체계 구축",
+          "publisher": "YTN 사이언스",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWl9DNG1LbWZYUjRuek1mNFpWbVlxSDdKLVFrcFhIVkFOYm5oVmZOeWNHYkFXQWhWRzNjQjlic3hxUFFxRjlrTlk5RndrUV9YNVNuTlNEZ0V3WHkwYkdkd0JzZ2NxYTFBV3l0RlpWX0ZHLTlRUWFoYXZ0OERoZ1VxSWFxV0Q5QmUtSk1qTQ?oc=5",
+          "published": "2026-12-03T02:02:01+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.328,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Second San'ao unit achieves first criticality",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
+          "published": "2026-12-03T15:41:16+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.897,
+      "id": 7
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Forging a stronger U.S.–South Korea partnership",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-03/article-8603/forging-a-stronger-ussouth-korea-partnership/",
+          "published": "2026-12-03T15:27:10+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.887,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
+          "published": "2026-12-03T14:44:06+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.858,
+      "id": 9
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Ontario agreements support European SMR roll-outs",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs",
+          "published": "2026-12-03T14:19:42+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.841,
+      "id": 10
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "ConverDyn agreement sees Antares secure its fuel supply",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/converdyn-agreement-sees-antares-secure-its-fuel-supply",
+          "published": "2026-12-03T13:48:45+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.819,
+      "id": 11
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "BAAJA passes House, includes provisions to reform nuclear permitting",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-03/article-8631/baaja-passes-house-includes-provisions-to-reform-nuclear-permitting/",
+          "published": "2026-12-03T13:08:41+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.791,
+      "id": 12
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Mason City considered for potential nuclear power plant",
+          "publisher": "KCCI",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3NHWndtTEJReGI2ZFcxUjQtMFVMUlFEQzkwcVpCc2lKUHpaeEg4bnNtWkZFNkUtZkJZdjJXekhzVEkyV3g5S1p6emNNLWx2M3piY0pmN1hCdUpTTFR1UDdkanc3WHQxUmlvUWlIc3lMSjliMDlSZFNnM3dTNVpaUmc2NktYZlBLbHUwbGRMeVkzdmplXzczZA?oc=5",
+          "published": "2026-12-03T00:56:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Mason City area is being considered for a nuclear plant",
+          "publisher": "Radio Iowa",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMGhZLUdza2gzcjl6SmFuMExEdzJZSVRaYTE1NUVQcUpDdTFmMEZBM0M3cGpRd1JaUDMybVBSbDJNb055Mk9uZWFweGUwcGhVYUpVSnhYRHV2ejhPeTBPTnMyUHdjbVpvRkViTTRwemZLNjBGeE5zV1lqUnFTVlk0VV8zU1JXalBDbU1jdUlONS1ZeEw3R0l3Yg?oc=5",
+          "published": "2026-12-03T12:06:07+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Mason City area is being considered for a nuclear plant",
+          "publisher": "Sioux County Radio",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ0xScG9DeHRHaURRWW1PVVFWcHBaVkEzNWhvS3hyQ3Q4eE5kc1lwVzJZQ2FOSVpVM3A0Mm1Tc3RlS056T0hhc1pTMXA2dG9SSTJ6ckpsMEFDMGpLYUVxaU1xXzVoYnFrLVJDWVVsV2d6eDFIdzQyR2VRWVI0LXlxaDg2LUVmeHB5Q3BlNU03WVNDTlUwR2NBTTVfaVI?oc=5",
+          "published": "2026-12-03T12:09:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.75,
+      "id": 13
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Approval of the Master Plan for the Development of Nuclear Power Infrastructure until 2035",
+          "publisher": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWZHT2d6Wm45bmE2cWlUdFBwY2dVRHNWQ2JHS0JpcTVyZHYtOHMwNGd5dllIMnRaS2hQZlhpN2phWC1Uc0tvVHlwNnh3ZURVUWdHWFRPMmJicURuVXZMOWNIWWIzVkc4X1FtbThzc2lNSTJCempuYmJoajUwVFlEUlg3RzQtbGoyZEJIVlJkM19lYm9IQUxJRXYxbzhmY0NTdzQyZTVkZE8?oc=5",
+          "published": "2026-12-03T02:45:17+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Gov’t approves masterplan for nuclear power infrastructure development through 2035",
+          "publisher": "en.baochinhphu.vn",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZkQ0RnZCS3NpTm90N2p2RHNSbU03N29LZ3VrbTdsRVVPNW9fYlNwSTBaM1ZCSDZBMTZZclVjeWZUWkYwdkpQY200TmtEMDFVZ2E3cU4waEY2Z2w3ekxBSVc0dDhBYnFQX2ItUktXN3h3UjVseDJXMjE5TjhIZTNzOUluMkdtekZOUFYzLTk5bWx6S1RwTDhZNEJraEtkV2lCN2ZsX0dUcHFMa0RiZTAyS2txV3owME5FemtMbDk1aG9LZ0xlMVluNVVGYw?oc=5",
+          "published": "2026-12-03T03:05:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Vietnam formally approves master plan for nuclear power infrastructure",
+          "publisher": "联合早报",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3U1QmtFXzJDTHd5WkVSQm04Z2pUR0R2S0dST0RkMTNJOTVmNV83Mi1tOXdnSnRlZnd6djZSVHhzb1JEc2c2N216S2VORG9HbERaWkR1NTgzbWlqWXB4XzNtX25jc0JWQldGVEl4V1g4ZTFTcW96X0dsZUZsR2RjRlEtSGtHUnBEVXdnMVJHa0FrRFVMdW1YQ2NqdjN3OGUySklub1JGQQ?oc=5",
+          "published": "2026-12-03T12:07:18+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.749,
+      "id": 14
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Hartlepool nuclear power plans backed by government",
+          "publisher": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mVjI5b1JlZGFNWDdpQl93amNxbjRKQ2hLa09QV19uWDRjbTViSENsMVY5WXhzazJHa3hqT2tmSkhqakJ6T1FRc09wNk1BcTRIclFwTlZ1LS01bmc?oc=5",
+          "published": "2026-12-03T09:33:11+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Hartlepool nuclear power plans backed by government",
+          "publisher": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TTzhibFJiSHVLWHZycHczQzBUM1JyLTNwRkxhN0RHMFdkWDVxaWxMU3ZhaFFScnB0YWVDbVJEbXZhX0JIWllPdE1VZlNZNlhCQ0hWRWhiV3hNZEhHenc?oc=5",
+          "published": "2026-12-03T09:33:11+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Government backs Hartlepool nuclear power project | ITV News",
+          "publisher": "ITVX",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZk9KOFhuemM1OG9ZcjA0VXNva3RnSDN6Z0NrTHJ1ZjdHVEJoRUhpcW5rMGRRZHNjT3dhbVhXQnBUZGRmMGxTTzFuZ1JCMEZlSEZYYkxUMEJqS1Awd19CckM4QTQwWGVLT291eFNzWlZzell1QXc3dHRhc3R0d2FJejIzWDFaZVdWOW91VTBJRW94aGI3UGlnaWdIZw?oc=5",
+          "published": "2026-12-03T11:28:12+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 2.722,
+      "id": 15
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
+          "publisher": "World Nuclear News",
+          "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
+          "published": "2026-12-03T09:01:21+00:00",
+          "feed": "wnn",
+          "region": "해외"
+        }
+      ],
+      "score": 2.62,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력연, 요르단에 반도체 소재 생산기술 첫 수출",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6TW52ZzlYMkk4UUo4RGE5cGR0ZkVwQjBLcGtuQnB6NFlvcmFNeC1hSjE2QzBUZ3Y2SW9uMTBoRXI2eEZqOERNdkFma1lJaURWMVpQamJJa0JpRThMbmVfa3VsRFc?oc=5",
+          "published": "2026-12-03T01:11:09+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "전력반도체 소재 생산 기술 첫 수출…요르단 원자로에 적용",
+          "publisher": "DongA Science",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90ekR4VHQxLTczNXBuSXJ3VUpqeXFBN3pfTDlEUkNUeTZZNHBlM0tHeGdIUE1aenlEdkxxN3lWeUtFQVV3Z2hiYzRGbXpldHE0TXJQYQ?oc=5",
+          "published": "2026-12-03T02:36:00+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원자로에 반도체 생산시설···원자력연, 요르단에 첫 기술 수출",
+          "publisher": "헬로디디",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuNDFxZ1VBSWVJSHkzeGtBaldLTVA0LXZxM1h1MmRWRHVwQW13b2w2TVRyTktSOXVkOUdWcjJ0ekp4ME9XYmdwNmoteTg0NURsczNyX2lWMkp0M3JqaEhJZk9QQUxYRS1XX1E?oc=5",
+          "published": "2026-12-03T08:30:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.598,
+      "id": 17
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력연구원, 요르단 연구용원자로 반도체 소재 생산시설 구축 계약 체결",
+          "publisher": "일렉트릭파워",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHNmo1cU1CbTVKZkYzWWJZTm5td2sxbU43SmNsRlY3T2RMTWpLTjBKUllTRnM2Vm9zQWRkaEdOOW8zVl9zcWtrZ2g4WDJFZHN5WVR0TGpRVzlFel9qcUswRkVIMHk?oc=5",
+          "published": "2026-12-03T02:36:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력硏, 요르단 연구용원자로 반도체 소재 생산시설 구축 계약 체결",
+          "publisher": "에너지프로슈머",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sMTBpZUg4eTlLdnh5OEdIVzVleFFya2gxOWtZSVVlVjZnR2UtcENkbWFRNllINkxjSG1ld2VfTnVkVkw3Y2tKWUx0S3g?oc=5",
+          "published": "2026-12-03T02:53:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력연, 요르단 연구용원자로 반도체 소재 생산시설 구축 계약",
+          "publisher": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrbXF2S2x3VE5oSjdjOEp0Sms3a1B2UkZ0SXZkN1dETVJmUWZrMGt0YlNHejRYcjZ3U1RMZDFHT0JEejR6WGdYVGRNTGY0VUptdHRHWjJJN1ppRnpya1p1cng1amJGWl83TzRhTWFR?oc=5",
+          "published": "2026-12-03T08:08:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.583,
+      "id": 18
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 경영진 내부통제 강화…윤리·준법경영 실천",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kWnl5czBYTHRPSlFXdElfaDJNU1NEOExxd0JfcDR3TXpEUkVldFlwSHlvZUxHZGt4akFjTko5QVBCbXdwMUoyN0JXd1M1SGNBbXR4Z3BfZWd6REZDZmxkcTFVYUw?oc=5",
+          "published": "2026-12-03T01:15:38+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 경영진 내부통제 강화 실천 서약",
+          "publisher": "일간투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfenRDdlZscjlFTTlkVTIxR2hOcU0xZm4wa3dLQ1pmbEFUOC0zdlZXWF9nRzM4RHpmSzh0Nk41bEI1VzVFblNfX0NtZTlvRlQ4bk5QT0JsZ3VMam1mREduYlgxZHpxT1ViY0tV?oc=5",
+          "published": "2026-12-03T01:27:35+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 경영진 내부통제 강화 서약…윤리·준법경영 실천",
+          "publisher": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04WVMxcU1KVnJrQ2Jud0JyYVFHYXRadDdvclJoUmpKRGl4NjNWZlEyWHVBYno3WG53OGRhRG1TbHduTkFRSGNZazNPOFlyZjA4b0ZXUDBfTk1oaGNNLVIxX2FBNXoxRTNKLTVj0gFvQVVfeXFMTVpSVV82UDNIOTFyV0JLb19VQlVCZFFJbUlkU1FQdHQtd1hKYzAxSDlreDdpVENoeDRkTnF6alhjeDh2ODc5YUpYdmRVZmtpZndsU2E3dzZ2TU55dWZNQUpMSk1XTFU4RDZOVEN6eGVJ?oc=5",
+          "published": "2026-12-03T05:12:46+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 2.461,
+      "id": 19
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원안위 예산 3천79억 확정…비경수형 SMR 규제체계 사전 구축",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwQlRVWWlTNVNNTDNDZVFTTk9vRWN1RE1PTi1DWkdseHBlTXIzczhvaGYxUDM1b0hKQW9IYnpvMmdEQlJ1emNmWEo0bnhEWnJITnZVX0FYUzFHamRNRTFKStIBYEFVX3lxTFBwQlRVWWlTNVNNTDNDZVFTTk9vRWN1RE1PTi1DWkdseHBlTXIzczhvaGYxUDM1b0hKQW9IYnpvMmdEQlJ1emNmWEo0bnhEWnJITnZVX0FYUzFHamRNRTFKSg?oc=5",
+          "published": "2026-12-03T00:40:32+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원안위 예산 3천79억 확정…비경수형 SMR 규제체계 사전 구축",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xOS1rczU5T1dnaWx4NVBHUUNyR2JDNG9ENktPME9KZm5ZODZtbzNiME1pUkRoZC1BaE1xcTJsR0V5WENsUEhQdXRzZk0yUmQ3ZUI0NXRMMUVfNnPSAWBBVV95cUxQcEJUVVlpUzVTTUwzQ2VRU05Pb0VjdURNT04tQ1pHbHhwZU1yM3M4b2hmMVAzNW9ISkFvSGJ6bzJnREJSdXpjZlhKNG54RFpySE52VV9BWFMxR2pkTUUxSko?oc=5",
+          "published": "2026-12-03T00:40:32+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "원안위 내년 예산 3079억원…비경수형 SMR 규제체계 구축",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yVFAwSmp1TXBNR1hIYkpmMUh1Vy1DeC13Y1pZa1FlVDN5X2pLVGNUaE9VS0p0bS0yTW1MZ0c5bnlhcVRrcmxBeFNzdE5wT25DSmFOMU5BWkhidw?oc=5",
+          "published": "2026-12-03T03:52:31+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.405,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
+          "publisher": "IAEA Top News",
+          "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-says-italy-is-committed-to-improving-regulatory-framework-for-nuclear-and-radiation-safety",
+          "published": "2026-12-03T00:00:00+00:00",
+          "feed": "iaea",
+          "region": "해외"
+        }
+      ],
+      "score": 2.244,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "DOE selects three states for NLIC host agreements",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-02/article-8630/doe-selects-three-states-for-nlic-host-agreements/",
+          "published": "2026-12-02T21:55:24+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.157,
+      "id": 22
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 미래 성장 위한 20대 핵심기술 개발한다",
+          "publisher": "소셜밸류",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02b2RGNVF4NmFMaEw3a29mc0NQZU5QYndHbjEzV1NBYTQ3S1VMLW9WQ19udGdsOENYYmVDZEZtUXQ5bjJ1dXFzdXJWTW91VGhlbWQtRXhZZjZpN3dDVVRreTViMNIBbEFVX3lxTE16T1RJU3hYZXVCbE9xY2NaZVkxcUhtTWllc25fSGZGMGhXaHBLa1dxSTBzc1d0Qnc1LVVqVGlYckpOSlU0Qm9aRG5TbXJORWg3R0RyaDd6WnBUTjZ5cklSbUloQW5aSmVkMlcyWA?oc=5",
+          "published": "2026-12-03T07:09:51+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, 미래 성장동력 확보 나선다 … 20대 핵심기술 개발 선포",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpNHNqa3ZCZ05jMDhtRXpXYUpiMjlnRm8ySGUxNmlGaExRc2JoM0JNNkVsRnNtd3VYSmxDUFU5Y0otVWRwV280UUtrd3E0N2VDdm40WVQydV83eDQzTkVac0wtOGNMdXFXTm5ReA?oc=5",
+          "published": "2026-12-03T15:30:40+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.89,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "India’s energy transition to rely on clean energy, nuclear power and waste-to-wealth initiatives: Jitendra Singh",
+          "publisher": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS2gzYXRKM2NxSlF5dl81NWVIQ2ZiSjMzRUhfZ2c5OEY0YzJWUEQ1WUh0QVJXUk53QnZnZW5VemxWV0xvb3RTYkF5N3o2UGJUUU43Rlo3Qm1DUFlhVEt0aTFSdTVoanJTZDhkazRvLTRVc2g4ZGtCN1c3VVV1WXIxZDVGSHFkbkxmX1dFQnlRYmZ3OHQ3RHpDX2MxdW5vZlQ3NkVrRXBjLWx4emtEQVZWaE0yRnNMZzh3UmtySENaYnNKM1NRRUtQTFNqcFg2alRO?oc=5",
+          "published": "2026-12-02T18:42:48+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "India’s energy transformation to be driven by clean energy, nuclear power & indigenous technologies: Union Minister Jitendra Singh | Akashvani News",
+          "publisher": "News On AIR",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT1ViYm9WSDVOSHJoUDVMX1NBeWZ5eklTQ1N2a0JLV3VNZEptRWxxX1VqWXFjd2lkSXhKR1RPUi02T09XVkdSb284Wkx3VzYxaDV1djBUM0FQMlAwNEtVZDViX1pNOEVfS0VlZ2ZnQ3Z5NjVrdlpZVHdqMWRER1JIRnlIdGRRNVAwdEdKd29FbE9HTFB0OTlBZldLb2VTXzNZYW96aF93X25NcXlMNVJFWU5CWU82X09NeEE4ekFxNTktQTVLZ1VwTmV3RlBiNnZfR2U1clhjRnFwNmFzMVVBUldoamhXZw?oc=5",
+          "published": "2026-12-03T14:45:35+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.859,
+      "id": 24
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "고리원자력본부, ‘사랑의 김장김치 나눔’ 행사 진행",
+          "publisher": "에너지데일리",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93WkFoS3VaOGZTd2tQMzA4dG5WQUIwNlhwWTRIMmRYaURZNE9TbGZ3Wmx4eEtPeFVhVVE2MUxQcXdVY0ZhblprM0pKb0RsU3Z0Vkl6UmdERjFoRGZUdXNzc3ZOX3A2d29nNHJsWFEtQW9jQQ?oc=5",
+          "published": "2026-12-03T06:52:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "고리원자력본부, ‘사랑의 김장김치 나눔’ 행사 진행",
+          "publisher": "영남신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Nc2JKQWFZdllIRnZOU01ld0N5ZDBvMlcyMDlOMVlaZFVQQ3pGSVJvTzFpdjUwSTBlYXBYcldSUDlmVHVmSGpkNEhFeXVnbV93Y2NJX0FQZG9IZXc4YzFLZXRGeUltRFpLSHhFRzFR?oc=5",
+          "published": "2026-12-03T11:13:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.711,
+      "id": 25
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[원자력안전위원회 2027년 예산] 3079억 원 확정 - 전체 | 카드/한컷",
+          "publisher": "대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmVYU0tYRThSTk15alBlbGVfVWRZQ3F6Z0Vyelh4U2dhMWtSMHRaeks3eWo3Nlh6cFByYmhMcHVyN0JGR2lvdzJnWXJJVENqSnNQUmppdXFHcG1DUG5odllIQ2ZuY1ZXbGpvbGRTSVFsMnpTdUJkcGlRV3k4OWlWcFVXTUlyZ0Vxcmg0?oc=5",
+          "published": "2026-12-03T08:18:58+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[원자력안전위원회 2027년 예산] 3079억 원 확정",
+          "publisher": "대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QR212a19CNW9sR3pfU0JEMWVsLVVTaF9yRmtadU1aWU9nSUxHNExJRER5MFU2cUd1SW5UNHJ3MlZUWUFNMkpGVi1jbS16WWRYODdpRzhDY0VCZ2o0a2pzUy1lR0Y0TjJ3?oc=5",
+          "published": "2026-12-03T10:44:30+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.691,
+      "id": 26
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "“원전 제조도시 창원에서 ‘미래 원자력산업의 길’을 찾다”",
+          "publisher": "유스연합",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ubjBZZ1hIVEUxZUg4OUtxYkZnQUQ4N2l1ZEJic29OUnBHbldiV0F6TDR3bTJsUU1CNGdRckVaOE5UM1JzOHNXazdHX3padHdqaUZN?oc=5",
+          "published": "2026-12-03T08:49:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 제조도시 창원서 ‘미래 원자력산업의 길’ 찾다",
+          "publisher": "경남도민신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RaTE4UVc2Qkxybm5CWHhDWld2Y0d1bEc4bzhISERwa0w4dFZ3ZU05SFd5MWw5OC00cWZPc1NfOFV6Z2Y1X19kQWVkTS0wT3NEYVVPX251dFByaFZZbXFwaGdIZnhPQmN4?oc=5",
+          "published": "2026-12-03T09:02:27+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.62,
+      "id": 27
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전 탄력운전·AI·로봇까지…한수원, 20대 핵심기술 선포",
+          "publisher": "전기신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TM1NTUzFwUzFMNXFHeHdPSjJDSDRRV0dhMlMyQzNJdmtBZ091cjJTZENCNUw4eS0ycnlkQXZzRk10SHNtYkNETkhMR0p0TjRkeDRCVk5DQmI3X213eGNEZkFXaFNVaGp2MGhoZXA0X1rSAXBBVV95cUxNUzNTU1MxcFMxTDVxR3h3T0oyQ0g0UVdHYTJTMkMzSXZrQWdPdXIyU2RDQjVMOHktMnJ5ZEF2c0ZNdEhzbWJDRE5ITEdKdE40ZHg0QlZOQ0JiN19td3hjRGZBV2hTVWhqdjBoaGVwNF9a?oc=5",
+          "published": "2026-12-03T07:41:27+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한수원, ‘20대 핵심기술 개발 선포식’ 개최...원전 안전·AI·로봇까지 과제 부여",
+          "publisher": "소비자가 만드는 신문",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5Q0Z5Mjc5OW9mbjBXVTkzdk9LTTFMNzVvQ2tOUTEwYXp5OWVHOS1TRmhnb2o2RU5FczN5ek93SG1NM2x1cXhkQzZtbDJzMzNtLXVPa0VVdW52bUFmUG9ROEp4WjRqVW9LY1VTQXZwNE9nNTg?oc=5",
+          "published": "2026-12-03T08:32:37+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.6,
+      "id": 28
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "대우건설, 국내외 원전 사업 참여 확대… 상용 원전·해체·SMR 전주기 역량 강화",
+          "publisher": "이코리아",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4elZfel9nOXlfT2kyWHdGRktiYW9ZdV9OX25nRzhnc1VRYnl1LWo5N0ZEdTNXT0dGU25RTklTd0ZtUXRIT0VqZUlGWnItd3BDSWVUOGdwYzY2NjBHd0xHUWhMU2kwVzRWMkJ1aTJBOA?oc=5",
+          "published": "2026-12-03T00:42:40+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "대우건설, 국내외 원전 사업 참여 확대 추진…원자력 전주기 역량 강화",
+          "publisher": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3bi1xYVlDVWdiQUp3MGpvSUZsTlZKWkpQdWxiNkI2bzJFcGRvVTd3SjhJQ3p1T05TMGN5VzJDXzR1cm45ckkteTFjU0lBbkREN0s0TTNJLTFYUQ?oc=5",
+          "published": "2026-12-03T08:11:41+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.585,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 99
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 53,
+      "kept": 33
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 100,
+      "kept": 88
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 50,
+      "kept": 5
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 1
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 174,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 3
+    }
+  }
+}
