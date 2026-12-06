@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-12-06",
-  "started_at": "2026-12-05T22:42:10+00:00",
+  "run_date": "2026-12-07",
+  "started_at": "2026-12-06T22:46:50+00:00",
   "engine": {
     "engine": "pending",
     "reason": "waiting for the Claude Code session"
@@ -10,18 +10,18 @@
   "feeds": {
     "gnews-ko": {
       "ok": true,
-      "entries": 59,
-      "kept": 39
+      "entries": 57,
+      "kept": 48
     },
     "gnews-ko-reg": {
       "ok": true,
-      "entries": 12,
-      "kept": 0
+      "entries": 17,
+      "kept": 5
     },
     "gnews-en": {
       "ok": true,
-      "entries": 53,
-      "kept": 47
+      "entries": 24,
+      "kept": 21
     },
     "wnn": {
       "ok": true,
@@ -31,7 +31,7 @@
     "iaea": {
       "ok": true,
       "entries": 15,
-      "kept": 1
+      "kept": 0
     },
     "nrc": {
       "ok": true,
@@ -44,7 +44,7 @@
       "kept": 0
     }
   },
-  "days_rendered": 71,
+  "days_rendered": 72,
   "status": "success",
-  "finished_at": "2026-12-05T22:42:14+00:00"
+  "finished_at": "2026-12-06T22:46:53+00:00"
 }
