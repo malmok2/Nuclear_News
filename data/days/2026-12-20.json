@@ -1,0 +1,803 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-19T19:49:51+00:00",
+  "engine": {
+    "engine": "pending",
+    "reason": "waiting for the Claude Code session"
+  },
+  "overview": "",
+  "stories": [],
+  "sources": [
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "靑 \"한미 정상, 핵잠·원자력 협의 가속…트럼프는 무역적자 방점\"",
+          "publisher": "이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXEzeE53M3g4MVpON2JIbHVEb012T3YwenczR0VQU0JSZWx0N21FWWFROHE5bXZKRERPclItTF95YTc1czUzMVBVVEw1aURHMVdMWDdxV0xnanF2Y1dDd1J2VzZmMFZSXzF5YjZIUnBkeG4zZDM2Ym44VDRiMVFTMA?oc=5",
+          "published": "2026-12-19T03:30:53+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李대통령, 핵잠·원자력 협의 가속 당부…트럼프는 무역적자·주한미군 비용 압박",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLZmpnSzR2V21ZRk9DR1lsOTRQNDhDNldpMEJRT0pIOEN6bDNCWnloRWg2Zy13VUdPN2k1S2kzUnU2YVBZdE8zWDFTMDN2X1N5dTZIRw?oc=5",
+          "published": "2026-12-19T03:54:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李 “핵잠·원자력 협의 가속하자”…트럼프는 ‘무역적자 해소’ 강조",
+          "publisher": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVhwcWNwVm42OERIb0hyaXdQMjktUnBSMTgtT3hMQVlYUWptQlBTcDJyTkpYcVNDbUJ2cXVKWHZYZlZNbmw0TTV2VS1pMnRiVnN5eFV5ejg2Vjc4VkQ4RGsyVjltRmdTTW1CZDU0aGlqcXgzYkJhZGhGQW5iS2JMakl4RGwxbWtmbkFYMlV4ejdQVHFlUVhBWHdYemk4QdIBsgFBVV95cUxOekxXbVBIdGo4TFJXTFhLWFZmbEI3MEJIQ0hPVi1obnJYZXlWSzN0TWVtdHhjSmxtRkVMN2dES3lIc1FCWXNsNk1rNDAxSkd4QldGY3NJNWRvbmpJX2ZzZ2xzVzlDeXFneDdRY1pWOUtqcTdMRzNaeEN4Ym4xMXhZVnRsMHhZS2xxTzVnYjFiWUEyNmwwZTVNMWZ6T2hlYlpieWViUXBxWTdadEVxMEplUWdB?oc=5",
+          "published": "2026-12-19T04:44:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李, 핵잠-원자력 협의 가속 당부…트럼프는 무역적자 부각",
+          "publisher": "동아일보",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxaWt5MlJucXBJWUJxQ1o5Wmw4X0xMSjV0Y0lrNmdiVXZWdFNhR1ZLdGtzQXNlRmdiZXg0d3IxRGQ0Vjd6OWlHWTYwRlpITWl6Z1pRMnNRcHFvMGppcEJSMTB4Ymc3OEkyV2lQcEwxWnN2THRYcG1n0gFmQVVfeXFMTkdlbElSR2s2TDBEREZSd2JrRnNsOG90ODF1cE9SVWhVcVkwYmpQMTR1eFRVaGM0OC1ObWRBME84OXdkMkNKci15aVVsM2lvaEtRelpybUkySUo4LWZxLTNvMFhkakdB?oc=5",
+          "published": "2026-12-19T04:45:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "청와대 “핵잠·원자력 협의 가속”…트럼프 무역적자 압박은 부담",
+          "publisher": "공감신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLaEJDUXB6eDhia1dTVmVGRTJCRC12YUN3YjRZTklNNTRDZlcxT2Q4RWoyeHFrUVNVd3pnalRjdzBUSnJZZW1ER3Nud3pfRVZzajVEdlFxRFpfYk83cm1VVG53c2dPRm1r?oc=5",
+          "published": "2026-12-19T10:31:34+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.612,
+      "id": 0
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "韓美정상, 조선협력 공감대…李대통령 핵잠·원자력 논의가속 당부",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50cWNtSXFSZnM3UGRfVW01TC12Tm9YZVBmcGNFS3N6UVpUMkI3ZElRYkNYdjBmcWVYQlBNYXVtaHRTcDJTSXU4V2JwcnI1eUlSbHdoZmNXZE5Nc21tSGQ4QtIBYEFVX3lxTE50cWNtSXFSZnM3UGRfVW01TC12Tm9YZVBmcGNFS3N6UVpUMkI3ZElRYkNYdjBmcWVYQlBNYXVtaHRTcDJTSXU4V2JwcnI1eUlSbHdoZmNXZE5Nc21tSGQ4Qg?oc=5",
+          "published": "2026-12-19T03:46:05+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한미정상, 조선협력 공감대…이 대통령 핵잠·원자력 논의가속 당부",
+          "publisher": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JUGRrdXI2OWlLQnJOYkotcmxIbW0xSFNmaG1uWXhlSkEwd3pNZTZSZlFuczJVQTVxamRrSGZLWkt6dnU1OG1YSkJVVTdmOVZ2eXZJTEdaLXozb1FlcExzTldUV3ZYR0k?oc=5",
+          "published": "2026-12-19T03:49:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한미 정상, 조선협력 확대 공감대…핵잠·원자력 협의 가속 당부",
+          "publisher": "파이낸셜투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sM1I0SmtSeFZtcFVENnZjRmNqSUVtYWlvWlV0ZW56S0E3a1ctLXhBdXI2X3Uxd1FqaGJXZ2cxNXNkZFNNZ2VnS3BLX1VrUFpCakFQZDZIOTNrOGtPaUFIOHNRcUlvNjVTaWfSAW5BVV95cUxObFZGWmdFaHpJSkpBVjFBdDBGN0s1UE1YYVdvYi1BdjE0c1VOM3ktWlZmeEtTT1A5UXZScmk5dThhWm5pZ3ZtQzNlT1Q1SS1XeTVWWmo2dEI3cmxSYnF6X1JwZTlfdkpDb0hMb3JNUQ?oc=5",
+          "published": "2026-12-19T05:12:47+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李대통령, 핵잠·원자력 논의 가속 당부... 韓美정상, 조선협력 공감",
+          "publisher": "파이낸셜신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PQ3AwSDVNdHZoNGpqRVFUanV3cFI5QnZyei1kcG8zTl9KYWhZZFVhUTR1TGRtNHRMNDJrd2EtTW1TM080Q3F3cnhFMGdSN1BHVXhuWTdxNHZBWWVlTVZwejh2SW1UUFhlRHY4?oc=5",
+          "published": "2026-12-19T10:26:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.608,
+      "id": 1
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이 대통령, 트럼프에 ‘핵잠·원자력 협의’ 가속 당부…‘조선 협력 의지’ 재확인",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfMUZabnpzdC1XU1RSS29yTGNxSmwzWVlJQ2tPTmhrUHk4SmV1ZUx3YmlvODRDM2YwQkp2TTBwLXZjRmE1UDU5dXZXQXpVYU1XZkFtMWtGb3FUVlU?oc=5",
+          "published": "2026-12-19T03:23:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "靑 \"이 대통령, 트럼프에 핵잠·원자력 협력 관심 당부\"",
+          "publisher": "한국일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52WW9ERk1UVlpuMFRMeTgxQWY3YUk1ZkNLVE01NE1VcnViMUZaMllzQ0ZyUjlBS0hPWlQ1eFNtZkZjb2xtelZxWGZkN3lkZ1N5SzJqdzBDenh5N2Q2SkE4NXRkalBiV2N4TFo0elZaWDV4Q1nSAXNBVV95cUxOdllvREZNVFZabjBUTHk4MUFmN2FJNWZDS1RNNTRNVXJ1YjFGWjJZc0NGclI5QUtIT1pUNXhTbWZGY29sbXpWcVhmZDd5ZGdTeUsyancwQ3p4eTdkNkpBODV0ZGpQYldjeExaNHpWWlg1eENZ?oc=5",
+          "published": "2026-12-19T03:36:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "靑 \"李대통령, 트럼프에 핵잠·원자력 협의 협조 당부\"",
+          "publisher": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5YWgtRnhYVkFsUkNGRzM1UktHMHFoTzJvbWc0cTNXZmFTNHlSUWlmdF91SlJSaVdpdzNnQzA0UTBFMDdhLXM5ekk3dG8tWGZUSW1pM0NOeFBkaThp?oc=5",
+          "published": "2026-12-19T03:42:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李대통령, 트럼프와 핵잠·원자력 협력 의지 재확인...무역적자 협의 지속",
+          "publisher": "경기일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14YzlGQXRXbmJCRmx1VDI1dlpjQTBLNWdmOFd0dWpBSVpqUVlYX3Y2a2d6bU9hb0hjTkpyWm9qUmpPdXEyZFU2UG9RZnpyTm45Y0xyYXM1NjRDTzA?oc=5",
+          "published": "2026-12-19T03:49:17+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李대통령, 트럼프에 '핵잠·원자력' 협조 당부…조선 협력에 양국 공감대",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xY1JfYml1MHJIaFpvV1lCQVNTajNOcWRjWFVvWTJOdExJbDJtSUJ5REE0bWs1Q3RjM2NVVi1JWTRBTWVzS0prUUdFN1FveUpNNk1PM3NaWVU5QzhTMXFfdg?oc=5",
+          "published": "2026-12-19T04:10:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李, 트럼프에 \"핵잠·원자력 협의 가속하자\"…조선 협력 재확인",
+          "publisher": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzQkQ4VVVnRzZOZmJETVpTZF9aQjVKNUQ2Um9vaWVDTzNSYWFtc1NtVHJBSHphYXhiMXFqcWJRNDd5MWQwVG1fVkxmaHpPU1cxajhwYVNQeksydw?oc=5",
+          "published": "2026-12-19T04:56:50+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한미 정상, 조선협력 의지 재확인…이 대통령 \"핵잠·원자력 협의 가속\" 당부",
+          "publisher": "대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PUVVmU2VJalpuX3pONVVfVDEyeHBUR0g3Ml8tSk1PNjd4TnlTY1ZYTV9yeW1aSFZoZVY2alVPVkxkTlpWbEpsc1RwOXRneVN1M0VaZVpsdDF3WlRkamlvYW9zczZQM3ltdWxRVQ?oc=5",
+          "published": "2026-12-19T08:21:22+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.522,
+      "id": 2
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[속보]이 대통령, 트럼프에 핵잠·원자력 안보 사항 협의 가속화 요청",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PdTJSdmhsTEZ6RjVaT2k5WHRtOVFuX19IbS1wQUhzd3dVZ2hBVTAxcjlqOXZ5RTA2SFNTa3gwQUZ4akJvaWhrZWdyM0N6Vjk4ZHctZGQydkJRSDE2RXlMS9IBeEFVX3lxTE1vVGhSNnJtNk9sV3pINmRiWkg1ZXNGUnM1Wk5fYmRLZy0zaGhYd3kxNWU2Nk1NLWVzdWdQNXZ0QXJObVhYVDltQnZsYXlaY2ZoSmd2NElIRGQ2S28xdmR5dnh5TkJEdDEycUtFMHlHZUh6dWp2MnBPdQ?oc=5",
+          "published": "2026-12-19T03:16:57+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 李대통령, 트럼프에 '핵잠·원자력 협의' 가속 당부",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zV1Y2OEJzc3dsR2lqX3pSNGNOUF81aGJ0UURXWnlhV1hYd2tscVhCOEVNYkhGZDFmZWtxVU1nekROdTFCVXdkd1Jxc3RpWTZScXpXQVNadDN3UXfSAWBBVV95cUxPQlRDM3JhbHRfMHZxWEFCWlJaMUVtY08zaXNXZF9XLUw5VWkyQUJ3WUx1OVdwWTU3dm9CWUw1SzkyVExpUnh4eWx5T05lSFNXd1NiMDBmQlFpVmMxVlpVLXo?oc=5",
+          "published": "2026-12-19T03:17:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 李대통령, 트럼프에 '핵잠·원자력 협의' 가속 당부",
+          "publisher": "연합뉴스 한민족센터",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbFhmMVlpcVV4WnZORUFKYzdGMTZKWTZIaEhXbGY4b0Y2blNXamFlaXJ5MVhYTGJ6RlBELVA2RU5jWG0tUE5aamIxLXRTb292bU4yZ1B5MVNFLVNyODViQ1RFdDBsdFpza29xUWxfM21HYzNT?oc=5",
+          "published": "2026-12-19T03:17:25+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 李대통령, 트럼프에 '핵잠·원자력 협의' 가속 당부",
+          "publisher": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqQUUyMWZKNi1VMW1PbDc2U2xXN3NZUHRubUpNTHljejJ1ZWFXdWJQSVJzaUJ4WmtUX29oc2RiNFVNZDg2WGRlYTFsY0xJSWV3TUlUVHZuZVJvUQ?oc=5",
+          "published": "2026-12-19T03:18:42+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 李대통령, 트럼프에 ‘핵잠·원자력 협의’ 가속 당부",
+          "publisher": "중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fY3AzeHFMTzdNSUZFcFZMY2x1NFIzeTFQSnFrZjBBTDV3dXo1VnliVS1lOGNnM2hmd0dWeHdXbHhGOTFGZF9QR0VBVzdBNzhVV2cwU1lR?oc=5",
+          "published": "2026-12-19T03:19:08+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 위성락 \"李대통령, 트럼프에 핵잠·원자력 협의 가속화 위한 협조 당부\"",
+          "publisher": "아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KQzVwVmNjRngzc1FQVklyQVpoNjk1cElFMU51aGxBMzdhYzJvZFl0QzQ0Z203Z001Skw5MFVIbXdOMU9aZElwV2x0MjQ0SHNCOERpTDAyRlJ5LVl1VkhXYw?oc=5",
+          "published": "2026-12-19T03:20:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 靑 \"李대통령, 트럼프에 핵잠·원자력 안보 사항 협의 가속화 요청\"",
+          "publisher": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sTE1IX2RFOTg0cG5ZWVJxelQyeV9mTUIzdzBpNjFzUEpvR3pEeFAxSTRJSkhETXc4a09SNlRtNUE2TzRwUk9walNMZG9qZEdSZ1p6bQ?oc=5",
+          "published": "2026-12-19T03:20:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보]李대통령, 트럼프에 '핵잠·원자력 양국 협의' 가속 당부",
+          "publisher": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kSXlzdzhQRWh2Q1VEc1ItNlgxU3pGM2VXUGJRSmRac1l0anBFczhTclprNF9GNmVpUDJFdkNYek9DUE40bnRWd0RYaVRxR2JYZmRLZ1Fxdko1QQ?oc=5",
+          "published": "2026-12-19T03:25:08+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "[속보] 이 대통령, 트럼프에 ’핵잠·원자력 협의’ 가속 당부",
+          "publisher": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNV0c5SXRkdGdMM0RPSmkzbU9uWGVjdGJndDI3Y0Zkb1UwM0p4ZllLQVlqUmdzeV92ckUzb1hmOWx4dkJiQzk0b2huaDFVVWZxeTllYWpneURhaWtVaUV6a3pma1pMN28?oc=5",
+          "published": "2026-12-19T03:34:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이 대통령, 트럼프에 '핵잠·원자력' 안보 협의 가속화 요청…북미대화 지속 관심 당부",
+          "publisher": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrSksxNlFPRDhTMXAweTU4c0l5RFg3T0V0ZkNoTHFrUkJ1V3VXUUFzVTgzMmFnY0N2bnVicl9OZFFDbnFkbEpYRjhraF9lVlBJVHd2blduS0FTbXJScTJlbNIBeEFVX3lxTE5rRUpINFhlZHJEZ3laMXJ0Z2t2TTNCTWN6ZjM1aEticms1ajl3cGFIaHFLV01fcjFCN3JQazFieGZjT2k5dGpuM3RCR05sY1VJaDRWaW5ZM2dXWUxKX3BHWlNHdmM5OXFRQ2I0Qk4wbWIzVnhjb0lVMA?oc=5",
+          "published": "2026-12-19T03:45:55+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "靑 “李대통령, 트럼프에 핵잠·원자력 협의 가속화 당부”",
+          "publisher": "서울신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95REVwLWN4LVRYcmlBOU5WTHg0V0Q4Rm5qYXhYNzVpcEpjYjc2WXBIb21jQllJb05QcURrYldGajZZdmZ4R0gxZU9uMkI4OXRZRFZaTnpMSGxibkNOcE1qQV9yQTIydGpJcTR6TURPSW8?oc=5",
+          "published": "2026-12-19T03:56:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이 대통령, 트럼프에 ‘핵잠·원자력 협정’ 협의 가속 당부",
+          "publisher": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yTlpkeXp0RXMxRFZ4c0FnZm1remFta1RrZnQzZFNTQzZrZWVZNW5IaXR5QTVsbmxOT0xYbUVCbE5kejFlVmJyOWd3S0g5dWRqLXBFZHBZM2N3ZnJ3dFNjZE5BclRadXFNbDhF?oc=5",
+          "published": "2026-12-19T07:52:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 3.502,
+      "id": 3
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원전 폭발 40분 전 구해준 아시아나…HL안양의 작별 인사",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nT3R1V0FOOGRBV0x0RWNDYkp6bkRDRE00M1dZSGtDMnBpTjdwb0RiZ1pZb2xmV0FFZS1aNnhNVGlGVkFZQTB1TEVNaGNuR1RGSl9qN0FpSVV4SWvSAWBBVV95cUxQc0FrckJqaklUZ1hmWjZNVEEzT283RUZVTTEtS0prVW5IbHRNMWk2TU92QkxCWEhCeTN0b1NhZ2R5dGFHVkhCOEJscUI0c3lvNUNTckxFcHRxMEFNOG1VMkQ?oc=5",
+          "published": "2026-12-19T07:03:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 폭발 40분 전 구해준 아시아나…HL안양의 작별 인사",
+          "publisher": "전남일보|진일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pRnNhcC1HWTJKS1h0anNtSkNZS3VHNXRMQ0pCR3ZLNHNBcGZqemctbzZOWTFVTHpKbWJFeDFQUGtTZjJnSGYzTXd1UnpSN2ZwZWc3bDR1X0dac1FJV3BZWE5xNjNOX096WFVBVkxpVQ?oc=5",
+          "published": "2026-12-19T07:13:19+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원전 폭발 40분 전 구해준 아시아나…HL안양의 작별 인사",
+          "publisher": "news.sbs.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaUd5Ujl2Rm5zQm5VMU9pRjkyTGV3OXA5NnBpcUY4WTVBZjVoT0VyYUpzcmJ4X2NJV3pVVHdqeW9PaGFXQ0lJUEdicUJtZG43YVdEdUF0MDdHVFpGNlkzWC1oVjVyT0c3UmVYSHlYTlJDeE5GTVRzdlYxQ2tqQUJnU3V6cWQ0dw?oc=5",
+          "published": "2026-12-19T08:11:53+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.515,
+      "id": 4
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[한미정상회담] 靑 \"李대통령, 핵잠·원자력 등 협의 가속 당부\"",
+          "publisher": "신아일보",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55Z3g4cGY2ZlpUeG04eHRYOU40YUJKRDdvMFg0ckNONHRGVk40NE5rUC04MlNRSk40N0htMlg5QnB1X1oyVnFkVGJoM2JxT3lOVXJwTjA2bEhDWE9OYmFvclB3UHJDbjJiVkFWcm02N0c?oc=5",
+          "published": "2026-12-19T04:38:42+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합)",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10cVJfS3NUb1JSX3JhUlhjZnQ4RTlXSmRsVVFFRmdlel94RmxjdF9iZHVvcy1leWFOVmpHdHc0VDNzaUV5MXRNR1FCdzhqZVJHeGxMdFl6aVp4RknSAWBBVV95cUxQQktPSjlQck14Q0ZjU1liNllBSzJhYkpYdVNrdENVcUJTVFUxWUpMRTR6dXdFRDRTX1hYS0k2X0YyTzNvSjFvZGZXYm1uYi1XWGpidVByMVF3VkxDMzBaN2Q?oc=5",
+          "published": "2026-12-19T06:21:46+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李대통령, 핵잠·원자력 논의가속 당부…靑 내년초 실무협의 진전",
+          "publisher": "SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16NVNsU2NWZm9fanlJd19CQ09LT0hXOUlrT1IzcXk3M2RYSzNaUXFKMkg2cFVPdUZ4RU1uWHZjUV90SXhJR3JoMlNpdzV2d181Z28w0gFYQVVfeXFMT2JTMC1HMk5BYlAxWGpXOVNxOWZ1VXJ6dTJ4RUFIQWRydEphc0dCaVFqMWhLU1hJc2NFSXQ0Q1NmWTdnNUJqYUZhWXo1MUhYa0xtQ1NsSHFiSw?oc=5",
+          "published": "2026-12-19T06:38:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 2.45,
+      "id": 5
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "What’s the status of Germany’s nuclear industry?",
+          "publisher": "ANS Nuclear Newswire",
+          "url": "https://www.ans.org/news/2026-12-18/article-8607/whats-the-status-of-germanys-nuclear-industry/",
+          "published": "2026-12-18T21:16:34+00:00",
+          "feed": "ans",
+          "region": "해외"
+        }
+      ],
+      "score": 2.06,
+      "id": 6
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+          "publisher": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5",
+          "published": "2026-12-19T02:29:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+          "publisher": "POWER Magazine",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkRaSzRRd2QtUThxbndSdVdnOUx4QUZoQ1pVTTFCVXdJaF9aZFMtaDE2SEpIZ2xMdTVDeHdVWmlwT2lTS0RZQ29DcTNpV1BPUE1OVTVvc29TVi13bjJOc3ViMmxSSTVYcm8td0x2ak5YN2hfWGdEbVVTMFVFd3NNVjY0R1BkNVRLd0lRMno2S1FSMG5JSktUQ2F3UW4?oc=5",
+          "published": "2026-12-19T17:51:30+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.918,
+      "id": 7
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "원자력·핵잠 당부한 이 대통령...주말 내내 '탄핵 여론전' 펼치는 여야",
+          "publisher": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nT3VpekdHaFQ4aEtlUWJVTlBSMndOQzEzcUcyTm1EdmhVVjA0NGpwbHJjZGk1RzlXTnFFRXZqODVVY2FxaWdJQjhKT1VBYXV1UHU4eHg0YnduTXcxblE?oc=5",
+          "published": "2026-12-19T07:42:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이 대통령, 원자력·핵잠 당부...주말 내내 '탄핵 여론전' 펼치는 여야 [뉴스와이드]",
+          "publisher": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwS3VsMzZQLVV2cG1fQm15S1NwRDB0REJsdGxiWnZjc2FhUGlYd25ldXY4RVZRM3RHWVJLLVJqNHROczdodVY1YzlEU0N6YTJqY3hsZVlSc0VRQ19FNGc?oc=5",
+          "published": "2026-12-19T14:18:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.77,
+      "id": 8
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Countries Expand Small Nuclear Reactor Plans Amid Funding Disputes",
+          "publisher": "BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0MkI0bk1LYllOOE5lTVhEcU9IYXJYSEIyLVB0aktLLVZ0NGU4NTNBZk1TYkluOTVvRkVUM01qb2hlUHFyWHR4dFAwekdabGRlLUk2Z2J5bjhBa1VvcnRYbWhWd2pEODRKb0xxMGhn?oc=5",
+          "published": "2026-12-19T13:37:42+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        },
+        {
+          "title": "Countries Expand Small Nuclear Reactor Plans as Funding Models Diverge",
+          "publisher": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80LU95bVRCaFFDQkItUEYwVE5VOVRZRi1NRzhnRnZUZVJZLXRpa05vdWJ5NHh6RmhxTlhHWkVuWE5vU005V0ZLT0FIamQ4eHBNeFgyUXJtMTRHWHhDVDUyeUdNY2NoSUdO?oc=5",
+          "published": "2026-12-19T13:41:04+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 1.744,
+      "id": 9
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "트럼프 “무역적자 해결 못하면 주한미군 철수”…이 대통령 “핵잠·원자력 논의 가속”",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpWG05Nkx6ZzZOQ1A3RjVfSnRTeUhabTJ0cGFHUjBNQmpzUUxHRlhEQkJvYkl3dUg2WEhrZGpRb1B1aXc3czJXZ1RpcndMeVkwMEJPWl9EVTYtZGFCc1FERXpBaDhjWjIzaXJr?oc=5",
+          "published": "2026-12-19T10:02:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "트럼프 “무역적자 해결 못하면 주한미군 철수”…이 대통령 “핵잠·원자력 논의 가속”",
+          "publisher": "KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtOTdaUEM3RElxNC1lNzF3WnNOaVd6MzJTQ0VndndZX204aEtqYjBvV0NrS2ZBZUZOWWpuc0xXVFhxTGt6SGpTMXIwUkhTdjNlUDhXZGNLN2dMY2s?oc=5",
+          "published": "2026-12-19T12:32:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.696,
+      "id": 10
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[한미정상회담] 핵잠·원자력 협의 재시동⋯트럼프 통상 압박은 과제(종합)",
+          "publisher": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92V0VDcFF2VDZwM1owc0xZZEFvMlVHZUtaVkpVRWwxWmZTMUE4dlljVlVBaU1pTXFrc3JpeHBQZkNnOXNOZkk0NmRjcw?oc=5",
+          "published": "2026-12-19T08:51:59+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "한미 정상, 핵잠·원자력 협의 가속 공감…트럼프 통상 압박은 과제",
+          "publisher": "국제신문",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPazRGVnFCdjl1bGV2T2Q5SkRGX0lQYVFEc2c4S0NBNHVMTTdTamVvREk4RTQ0OTRGb3NGNnNEWmtuSjNnNVYybkF1a0ZLcFZtSTZHLWQ0RjYtdnpGbGVOT0NrOHBqbjZ2dEtleDFwMExkS2hOQlN6eUJaN0ZVUUFBMnkzdnc1NDNzODhLai1R?oc=5",
+          "published": "2026-12-19T09:22:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.564,
+      "id": 11
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05dVRtaXBUZHpMamYxWDlDQkNCeVNLWWk5MTI2Z1EtSHpVQkJpQWxKR0kwd1NoOWl0dTBod1R6cmV2c0gzTm4wVTQzcmJSUUhLZS0zRg?oc=5",
+          "published": "2026-12-19T09:20:36+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "“원전도 무탄소”라던 정부…전기차 보조금 우대선 ‘쏙’ 뺐다",
+          "publisher": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fb213aGZ0LWhLV2V1dTE2NDVjZjJRZHRIVDExRTFlek01Vk1EbWtJZnVOX2hyWkJWb2pjSDdSdmg3cmJXdmc?oc=5",
+          "published": "2026-12-19T09:20:36+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        }
+      ],
+      "score": 1.563,
+      "id": 12
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "[한미정상회담] 원자력·핵잠 당부한 韓…내년 초 실무협의 속도낼 듯",
+          "publisher": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRXAycUJqeWxwcm83WlRjSmxDUnJVZGVJNGZhN1BwSEFqOFprdjJmNHRmclJnU3g2ZTFtWkFRWmNURkRRRmotYldNMTR5S3drS2J4MXJ0NEo1MjDSAWBBVV95cUxQRHF4SzVqQUJnS2EyVDkteEwwYmd5YVNta1k1M25YOHNhU3ZtSXM5N0JBUkZ5aFU4MlZYYlRmSWRGaFJQMjh6MEE3c3JyZ2t5S2xJeXAxbnhSbmVERTBYWWI?oc=5",
+          "published": "2026-12-19T05:53:54+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "원자력·핵잠 당부한 이 대통령…내년 초 실무협의 속도낼 듯",
+          "publisher": "SBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10WndpeVRZdTBGWFZidXlodWQ5OFExTjJLREYwQ21Lb2lqYjFtR3E3dmhmQ1dLYUxVZVlEaXFfOGdleEU0R0xOQ2dKSUZUeXRZY09YYjlfQ0RaUWg1R2R1M2RpVkRjc3JmaEE?oc=5",
+          "published": "2026-12-19T06:33:12+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.447,
+      "id": 13
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "이 대통령, ‘핵잠·원자력’ 협의 가속 요청…트럼프, 무역적자 압박하며 ‘절친 공간’에 초대",
+          "publisher": "채널A",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wUEVHQzlrRjk4LXhOOWVGX3RHcnRBQkZ4SGY2V2pnNTBWUDJHckZWZGtyUW1VT2lFUW5vWlJfSGlCelkxU1p0LWs2STU3c0p6cFFxREFwbFFKNktWb1HSAWNBVV95cUxOeF9RS1FxRS1jSHFqSDhvUUdxbHd2bTdjTjZLdXFvSFdPdkt1aS1zampucjhLa2VlNG1OeE9PMWhtT0pLd1ZxTlg0bE5uNFhvOGc5Qm1sNVJfSWZ6TWloZFpuMVk?oc=5",
+          "published": "2026-12-19T03:20:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "이 대통령, 핵잠·원자력 협의 가속 요청…트럼프는 무역적자 해소 강조",
+          "publisher": "민중의소리",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MVklqczFDM1ZWU084SFA4M01KUk9GZ1dYdk9ZcjJfajRUY29ib0dCbFBVMmlGYjB3a29YS3JlOTBBalY4amZnM1F5aw?oc=5",
+          "published": "2026-12-19T05:42:21+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.411,
+      "id": 14
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "트럼프 만난 李 대통령 \"핵잠·원자력 협의 속도 내야\"",
+          "publisher": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwcGV3bVNTQjRIY0pBb2pBRmxPa21uak9IZ1hZN2RSNEItT0NoM2FLLWVDMEwtVnRWWTZudmFuVnpfcGVCRkdJLUpiSQ?oc=5",
+          "published": "2026-12-19T05:03:24+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        },
+        {
+          "title": "李 대통령 \"핵잠·원자력 협의 속도 내야\"",
+          "publisher": "아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9teGdONzFEamI3ek5na1V1RkZQM205a2FFZXZyczMxc2FPRDJ0bC1Jby1tdGpxZ2R3a2s0UHdwY1hkWjFVeER1Z2l0WkQ?oc=5",
+          "published": "2026-12-19T05:03:24+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.384,
+      "id": 15
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "한수원, 생성형 AI 플랫폼 '하이누리' 국제표준 인증 획득",
+          "publisher": "워크투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwZ1JuaW9HYTV3Sl92RmVXOERUU09BaUxKNW5kZGEwenpDZ3FQSFREaVBlMHNKSExnNjJrb21YeDRPUlphTTRTTkJPVFVLZzRwbjhhMWZvUGVfMTBzNGNFNHBUMXMxTmRzbS1mTQ?oc=5",
+          "published": "2026-12-19T01:48:36+00:00",
+          "feed": "gnews-ko-reg",
+          "region": "국내"
+        },
+        {
+          "title": "한수원 원전 AI ‘하이누리’, 국제표준 인증 획득",
+          "publisher": "에너지안전신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Tb2xSYWlwUnIwNGJjWjNBR1lPZVZDNFpQQkQ4bHRhNm9XbzlRM3FfNzhub2N6THF1Ulo4Uld0amdGajhzZ2x5RFhMTkxadVptVzl0ZFNxN0tBUmVUM2UtRUVzZXM?oc=5",
+          "published": "2026-12-19T03:20:03+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 1.313,
+      "id": 16
+    },
+    {
+      "region": "국내",
+      "items": [
+        {
+          "title": "세계 최초 중수로 원전 해체 연구시설, 경주에 문 열어",
+          "publisher": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvbG9OQU1LVjRlTlVjRFFMNkFNOVdfN3FmbHpRUFllbTVBQ0pWOVpaMi1LRW9TdzdYNHllOGJKUVhCaWZXUTVPRkFLSFlCSF9fYnIxMHdRNWFQRzAzeEE?oc=5",
+          "published": "2026-12-19T17:55:00+00:00",
+          "feed": "gnews-ko",
+          "region": "국내"
+        }
+      ],
+      "score": 0.92,
+      "id": 17
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "How did the Three Mile Island accident affect views of nuclear power?",
+          "publisher": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMTJiUnY3SDkzR1oySC1JRnBlb0NiaDJDbHdTUFBVcUNFWkNGZWxXZ0FMQ2xxSk9ieS1adzR5NExIOFZtaDEydTdleU5MSGxfZDgzaVBxSnA5ZVBvMlBoeDZqXzAzUU1xMlhhNjBhNm9oSDVSY2ZLT3k3cHo5b3QwN1VkaDRIMHpzUFlGbk9CQk1IcjZzTnR0c0lMMFNJUzRFajg2SlU1LWE?oc=5",
+          "published": "2026-12-19T17:28:30+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.902,
+      "id": 18
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Uzbekistan, Germany’s NUKEM establish joint venture for nuclear plant construction",
+          "publisher": "Daryo",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXJJZ0lxLXRYaEtMZ1hGOU15MnNwVzJQQUUyUWctQlNYd2t4S2U3VnkxZnptQmZGWFFLMUVMWm16bmxaZXU3dHVSN0R6TEVzZjg5YldrUU4zOGFuUC1XeG9kcmlSQzhPak5mTXJlQUxFNEotbFdPSHBmVm5KeDZvaXNzcF9qRXpwYnRpWU1sbG1USXZvNzg0dEtSN1o0cnJKZHZDTm42azQwelc3MTZncmh3?oc=5",
+          "published": "2026-12-19T17:00:56+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.883,
+      "id": 19
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Rosatom fuel to stretch floating nuclear plant refueling to four years",
+          "publisher": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkYtc1MyWGhQNnlHaG9qbWxNdVo3bG1ESUJKSVpQZk5OeHBvczVSQVdpRnRlaFJ6Smp5cHY0WDdtY0tUbEtmYXB5OTBBQWdMWkxTbnJ2RFh4dEp0UHVDM3lpdENybS13QjVvOFlMamZJek84U1c2VGd6T19QQkhzT204WWJsV2Z2bXk3d0tYMjkwREd6WEE?oc=5",
+          "published": "2026-12-19T14:50:15+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.792,
+      "id": 20
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Is Constellation Energy (CEG) Undervalued Following Project Atlas And New Nuclear Power Deals?",
+          "publisher": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcWZUZEtGUVdldnRBeDZlUHowV0hMSGRYVzl1ZzVENDRtaGJLeHZLQVYwN1dvUnU0VmhSSGNJZEVaMm5GNWdLTkxXOG5XMGVJcTVOaTdSeHpISWRpY1BwOXc0cnA3SmRkQUlmQThDaFNjdjJEbWg4ekkyVVZrNVN5NnlWYy1MRm00cjBSU0FKenl4RzBWUDRuMlI3VF9CQjhJM1FSVGNkNWZRbWRsZFRpT0xtcDBZVUxpZU0tNEhFMHJiR05QNWFqR0QxOE1UTFh6RHd2c01n0gHbAUFVX3lxTE5QbjQ2MWt3WnZscVBFdGlYcmxybzB3R2otUzBGdjRVYzlPWURjdmdmenlZSmV5OVFoMlJkQUxaRUtCbnRKbVN2R2J2OTUtZXdvWktldWphS0pGOUV5LXJaNHZhN0JKdEJrM2ZlSExtYzlOU21sZEdobWZ2RVowQnZ0RGJJVUlBYWpsNVlsUU1hblQzWXFLWkZVV01WRGJaSGJvUzRRSUppdHBEV3JmWlcySzdxLUR5bTBVUWtnYkxHOWRocnluX1JwaFg2WkUydURMajkzQ1JjV3piVQ?oc=5",
+          "published": "2026-12-19T14:09:58+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.764,
+      "id": 21
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Rosatom readies 50% higher-energy fuel for world’s only floating nuclear plant",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOXzhselNNeDlfVDFxaUZtbWZfNXBqeE05M2UxeVJXbU9MbWozVVplcEJuN0NUNkNhangtRjJjSEdROHR0ZTFkSVFWM3JNbmp1eGdoaGZLSGVuUDY0QXJlWE9hQUJydzc4eVE0OWswRHFRNTRLSUxGYlZVczBvSUZ5bGxhbXNGaWNN?oc=5",
+          "published": "2026-12-19T13:49:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.749,
+      "id": 22
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Nuclear Stock newcleo Soars 61% in a Day",
+          "publisher": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNekRDbjZTZjhxQTNCMVRfakVueVNYRWxzVHVTUmc4ZFVuWl85NnZmWUpyczFDcVZERHViVExOMzBjbENKUVNFd3dTaDQ4RlJ4eEhkam1STkwwMkRJR2g1RkRhNTduLTdNTTNtUFVVTlh4WTlyMTJyZHBSNEQ2Q2Z5R01JYmo1MFhYR1dr?oc=5",
+          "published": "2026-12-19T13:18:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.728,
+      "id": 23
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Hardin County resident requests moratorium on nuclear power",
+          "publisher": "Times-Citizen Communications",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcDRZUnpPQkdQODdIRm9ZVXdXR1BHNjhYMFcycWFPQnRKNGlWbU0tZW9xQ2ZJWXpkMUozYTQ2blMxamI0MkN6NzRFUm8yOVV3OEhxNEh0YWgtVHkyMXdIdmx4Wmg1S0xHN2sta3VUbTdGUjB1a1ZwUXdOeUstdl9qMTRFT0poWldMZXlYTnVNZ2hmaXVFQWt2MW9raTU0OGtEMl9lTTVPMjhtMVI3aTB0d0ltTUNfSUhER1Vhc3BOQTB4cEJieE90US1XcWMtNFpES0gwdlRLLVJBMVE?oc=5",
+          "published": "2026-12-19T13:00:00+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.715,
+      "id": 24
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Air Force selects three microreactor developers for ANPI",
+          "publisher": "American Nuclear Society",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2FudkJ6MlVJMnRTZ3hkSjhVemhxVVdadnhzZktiU1ZGUm5qU3pLUHowUFhxaDl3LUhva0ZUbXIzVkJqTlM4MVpMZUFtVnhpdXNxczIzYVh3WERIOGtESjJaczl1U3I3MG5HelJtTTZpUXZWa0R1azdVYjBKc01UNXNsODlreGozWDMweW5KbW5lX2dvejlweUlZWQ?oc=5",
+          "published": "2026-12-19T12:27:49+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.693,
+      "id": 25
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "From SBI to Tata Electronics and Kudankulam nuclear plant: India's biggest cybersecurity breaches and attacks in 2026",
+          "publisher": "ET Now",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQ1BIcnpCeFlqMHBITDNsWHhpOUZIeDJpY3djdG9yMnFfeVJRVjktWnJzZi1zaWk4QXlQaHA4TjRCUlpRbUZ2ZU1nRTE4U3Q3VHlSODBHRjJ5U3EtVFYweEZQa3dNOHlGaXlYd1VNVGRuT2R6LW9CYWgxdjN2dEdkaV9tR1c4amU1eWF1ZGthX3dxcFJPZ2tySk1EVDFIa2lxenBBbm1FR0QtYnRmUFNPVnNlbGZOb3VmN1p6ZEtzSWtSQ1lwdENXMG9RT05PZWNSV2pUZmdsTWZEVzM2U1V5UzBubGk3OXVHVjZXNE5NTUlIZDFlQUIwWnJ0S0wzeEIteXBwR2JFaV9Oc1plZzdRRHpVTU40Z9IBmwJBVV95cUxQdWFxRDQ5TndxT0lWNDljZkdHdTdLX0lVX2J2Ylk2QlF6enNKdDZScFlLUzJ1Y3JHSGVLZGdoSjJqQzAwQ3VDTlRPYm84Z3dLM010TVVGZzZuWUowYU5nRG81YzlHUU1HZmVCN2dQZFJWbU03MURoaEthZk1YS3Y5QjNkUkE2YUtweVBSVjZuR2JQYUlUc3dTRFlIaHNpTWJrSFFSUmxOeHVBV09oV2RTSzMtZ0FfZlVRVUNqZ0YwS3A0TDc3RE5abWRLU0tSX0Q4WVNGendJT3JOUkNEQ3FSN0RJV1ZKVzZ0MGtMSXJrVnpVUHFfRVhXV19ZMHFTNV8xdnBzYVoyRXppTW45OE9iRmhlM3FWdzgwcXF3?oc=5",
+          "published": "2026-12-19T11:41:23+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.661,
+      "id": 26
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Valar Atomics Receives Approval to Operate Nuclear Reactor Independently to Power NVIDIA Systems",
+          "publisher": "TechRitual",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wMkRrR2V6MlZOS0JjWlhZT3g0ZXZTTkwxYnhUeXRNM0xqN3dPLUg1dTZzeUxRaDlhZllzaVV1emphTWJqZ0dqZmpLUHc2UXNzQzc5ZlhqZFF1MUt1bzBaOXd3QlZ1ZThaSFVRSnBBMzU3a093WTFz?oc=5",
+          "published": "2026-12-19T11:07:54+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.638,
+      "id": 27
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "Why Nuclear ETFs Are Worth Considering for a Promising 2027",
+          "publisher": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSHF0Q2c4bWxGbUJ1TzRTTFZLNHc0NzdkSDF4SXpOZEhTcnZocTRBU01lVm5tVHlSczNGSS05NDV6NG81Y2haUHdEVEdHTldGbUVDMnV5VVpMbEd3NFAyUmZyRUZBS3JQQXVZdXlQUXFZd1F4ZVBtOS1PeDMtYU9zZVpHa0o4c2o2NE1qSlNWaUp0N0pvWENldjA4MXQ4YzcyazBnNUZreGZBM1hiWnNaVlFpWjNZdEFFTXc4NnRYSDlTRHhQRThyMkFOMkxuellOMnc5NHZDRjJSRlh6enc?oc=5",
+          "published": "2026-12-19T10:31:38+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.612,
+      "id": 28
+    },
+    {
+      "region": "해외",
+      "items": [
+        {
+          "title": "US tests shipping container-sized 1 MW nuclear microreactor",
+          "publisher": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWRsWVBHWklrX282SmJMUU9hOXJpTXJRajlYNU00Mk9nRlp3REV5a2JKNjliWmhJeWtOWlIxMVh2UkZtVzB4Z0xzTzFGUkZCdExVUVJWX1gxano5M04ydE41NkQwSTFYeDF1ODNiN3htLS1rQ19fY29Xa1pvbVJMZHZsTzVRazdRdVBMcQ?oc=5",
+          "published": "2026-12-19T10:22:25+00:00",
+          "feed": "gnews-en",
+          "region": "해외"
+        }
+      ],
+      "score": 0.606,
+      "id": 29
+    }
+  ],
+  "feeds": {
+    "gnews-ko": {
+      "ok": true,
+      "entries": 100,
+      "kept": 97
+    },
+    "gnews-ko-reg": {
+      "ok": true,
+      "entries": 15,
+      "kept": 6
+    },
+    "gnews-en": {
+      "ok": true,
+      "entries": 47,
+      "kept": 36
+    },
+    "wnn": {
+      "ok": true,
+      "entries": 51,
+      "kept": 0
+    },
+    "iaea": {
+      "ok": true,
+      "entries": 15,
+      "kept": 0
+    },
+    "nrc": {
+      "ok": true,
+      "entries": 168,
+      "kept": 0
+    },
+    "ans": {
+      "ok": true,
+      "entries": 50,
+      "kept": 1
+    }
+  }
+}
